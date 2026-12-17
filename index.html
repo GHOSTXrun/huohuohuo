@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>H3LIX</title>
+<title>RinOrb</title>
 <meta name="description" content="An autonomous agent on Solana Privacy Rings. Coins paired to $H3LIX send it their fees. It pays holders in private. Hold and it spirals.">
 <meta name="theme-color" content="#07060f">
 <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/icon-32.png?v=3">
 <link rel="apple-touch-icon" href="./assets/img/icon-180.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://h3lix.vercel.app/">
-<meta property="og:title" content="H3LIX">
+<meta property="og:title" content="RinOrb">
 <meta property="og:description" content="Paid out in private. An agent on Solana Privacy Rings.">
 <meta property="og:image" content="./assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +28,7 @@
 <!-- the gate: name, connect, enter -->
 <div class="gate" id="gate">
   <div class="gate-c">
-    <h1 class="mark" id="mark"><span class="mark-txt">H3LIX</span><canvas class="mark-px" aria-hidden="true"></canvas></h1>
+    <h1 class="mark" id="mark"><span class="mark-txt">RinOrb</span><canvas class="mark-px" aria-hidden="true"></canvas></h1>
     <div class="gbtns">
       <div class="conn"><button class="btn ghost big mag" id="gConnect">Connect</button><div class="menu" id="gMenu" hidden></div></div>
       <button class="btn big mag" id="gEnter">Enter <b>›</b></button>
@@ -58,7 +58,7 @@
     <div class="sticky">
       <div class="wwrap">
         <p class="eyebrow mono">00 — The agent</p>
-        <p class="bigtxt" id="bigtxt">H3LIX is an agent. It takes the fees of every coin paired to it, hides them inside a Privacy Ring and pays its holders in private. The longer they hold, the more it pays.</p>
+        <p class="bigtxt" id="bigtxt">RinOrb is an agent. It takes the fees of every coin paired to it, hides them inside a Privacy Ring and pays its holders in private. The longer they hold, the more it pays.</p>
       </div>
     </div>
   </section>
@@ -157,7 +157,7 @@
         <h2 class="scr">Paid through Solana Privacy Rings.</h2>
         <p class="body">Scroll, and watch a payment go through the Ring.</p>
         <div class="cipher" id="cipher">
-          <div class="crow"><span class="mono k">from</span><span class="mono v">the H3LIX agent</span><span class="mono t">public</span></div>
+          <div class="crow"><span class="mono k">from</span><span class="mono v">the RinOrb agent</span><span class="mono t">public</span></div>
           <div class="crow"><span class="mono k">to</span><span class="mono v">your wallet</span><span class="mono t">public</span></div>
           <div class="crow"><span class="mono k">amount</span><span class="mono v enc" data-plain="your share of the cycle">your share of the cycle</span><span class="mono t" data-t>plain</span></div>
           <div class="crow"><span class="mono k">asset</span><span class="mono v enc" data-plain="the fees the agent earned">the fees the agent earned</span><span class="mono t" data-t>plain</span></div>
@@ -179,7 +179,7 @@
         <article class="card rv"><span class="num mono">B</span><h3>One signature</h3><p>Sign one message in the terminal to derive your private wallet. No seed leaves your browser.</p></article>
         <article class="card rv"><span class="num mono">C</span><h3>Public fallback</h3><p>Holders who never register still get paid, as a plain withdrawal to their address.</p></article>
       </div>
-      <p class="note rv">Privacy Rings is Helius's shielded pool, in alpha. H3LIX is an independent agent built on it, not a Helius product.</p>
+      <p class="note rv">Privacy Rings is Helius's shielded pool, in alpha. RinOrb is an independent agent built on it, not a Helius product.</p>
     </div>
   </section>
 
@@ -252,7 +252,7 @@
           <a class="btn ghost mag" id="cardX" href="#" target="_blank" rel="noopener" aria-disabled="true">Post on X</a>
         </div>
       </div>
-      <div class="cardwrap rv"><canvas id="cardc" width="1200" height="675" aria-label="Your H3LIX holder card"></canvas></div>
+      <div class="cardwrap rv"><canvas id="cardc" width="1200" height="675" aria-label="Your RinOrb holder card"></canvas></div>
     </div>
   </section>
 
@@ -265,8 +265,8 @@
         <a class="btn ghost mag rv" href="./terminal/#docs" data-enter style="margin-top:24px">Read the docs ›</a>
       </div>
       <div class="faq">
-        <details class="rv"><summary>What is H3LIX?</summary><p>An autonomous agent. It collects creator fees from coins paired to $H3LIX, shields them in a Solana Privacy Ring and pays $H3LIX holders every cycle.</p></details>
-        <details class="rv"><summary>Is it part of Helius?</summary><p>No. H3LIX is independent. It uses Privacy Rings, the shielded pool Helius publishes as an open SDK.</p></details>
+        <details class="rv"><summary>What is RinOrb?</summary><p>An autonomous agent. It collects creator fees from coins paired to $H3LIX, shields them in a Solana Privacy Ring and pays $H3LIX holders every cycle.</p></details>
+        <details class="rv"><summary>Is it part of Helius?</summary><p>No. RinOrb is independent. It uses Privacy Rings, the shielded pool Helius publishes as an open SDK.</p></details>
         <details class="rv"><summary>How do I get paid in private?</summary><p>Open the terminal, connect your wallet and sign one message. That derives your private wallet; the agent pays it through the Ring.</p></details>
         <details class="rv"><summary>What is the spiral?</summary><p>Your multiplier. It grows from 1× to 3× over 30 days of holding and resets when you sell.</p></details>
         <details class="rv"><summary>How does a coin pair to $H3LIX?</summary><p>pump.fun lets a coin trade against another coin instead of SOL. A paired coin quotes in $H3LIX and shares its creator fees to the agent.</p></details>
@@ -282,6 +282,6 @@
   </section>
 </main>
 <div class="wipe" id="wipe" aria-hidden="true"></div>
-<script type="module" src="./assets/js/home.js?v=9"></script>
+<script type="module" src="./assets/js/home.js?v=10"></script>
 </body>
 </html>

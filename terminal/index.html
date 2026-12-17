@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>H3LIX — terminal</title>
+<title>RinOrb — terminal</title>
 <meta name="theme-color" content="#07060f">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png?v=3">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png?v=3">
-<meta property="og:title" content="H3LIX terminal">
+<meta property="og:title" content="RinOrb terminal">
 <meta property="og:image" content="../assets/img/og.png">
 <link rel="stylesheet" href="../assets/css/base.css?v=3">
 <link rel="stylesheet" href="../assets/css/term.css?v=3">
@@ -15,7 +15,7 @@
 <body class="term">
 <canvas id="bgpx" aria-hidden="true"></canvas>
 <header class="tbar">
-  <a class="brand" href="../" data-home aria-label="Back to the home page"><img src="../assets/img/icon-32.png" alt="" width="22" height="22"><span>H3LIX</span><em class="mono">terminal</em></a>
+  <a class="brand" href="../" data-home aria-label="Back to the home page"><img src="../assets/img/icon-32.png" alt="" width="22" height="22"><span>RinOrb</span><em class="mono">terminal</em></a>
   <nav class="tabs mono" id="tabs" role="tablist">
     <button role="tab" data-tab="rig" class="on">Rig</button>
     <button role="tab" data-tab="wallet">Wallet</button>
@@ -153,14 +153,14 @@
     </div>
     <!-- DOCS -->
     <div class="pane" data-pane="docs">
-      <div class="phead"><p class="eyebrow mono">09 — Docs</p><h1>man h3lix</h1><p class="psub">How the agent works, what it never does, and the honest limits.</p></div>
+      <div class="phead"><p class="eyebrow mono">09 — Docs</p><h1>man RinOrb</h1><p class="psub">How the agent works, what it never does, and the honest limits.</p></div>
       <div class="box man mono">
-        <h3>NAME</h3><p>h3lix — an autonomous agent that pays $H3LIX holders through Solana Privacy Rings.</p>
+        <h3>NAME</h3><p>RinOrb — an autonomous agent that pays $H3LIX holders through Solana Privacy Rings.</p>
         <h3>CYCLE</h3><p>Hourly, on the hour (UTC): claim creator fees from paired coins → deposit into the Ring → snapshot holders and spirals → one private transfer per batch of up to 15 holders → sync and publish.</p>
         <h3>WEIGHT</h3><p>weight = balance × spiral. spiral = 1 + min(days held, 30) / 15. Selling any amount resets days held to 0.</p>
         <h3>PRIVATE WALLET</h3><p>Your wallet signs the Solana off-chain message <code>TSPP/derive/v1</code>. The Privacy Rings SDK turns that signature into your shielded keys, in this tab. The keys are never sent anywhere; only the public shielded address is stored, in this browser.</p>
         <h3>REGISTRATION</h3><p>A Ring transfer can only reach an owner who published a shielded address onchain. Holders who never do are paid as a plain public withdrawal instead.</p>
-        <h3>H3LIX NEVER</h3><p>asks for a seed phrase or private key · moves funds from your wallet · signs for you · shows a number it did not read.</p>
+        <h3>RinOrb NEVER</h3><p>asks for a seed phrase or private key · moves funds from your wallet · signs for you · shows a number it did not read.</p>
         <h3>LIMITS</h3><p>Privacy Rings is alpha software on devnet. Private payouts start when it runs on mainnet; until then the agent pays nothing in its name. Ring transfers hide amount and asset, not who sent or received.</p>
         <h3>SEE ALSO</h3><p><a href="https://www.npmjs.com/package/@heliuslabs/zolana" target="_blank" rel="noopener">@heliuslabs/zolana</a> · <a href="https://pump.fun" target="_blank" rel="noopener">pump.fun</a> · <a href="https://solscan.io" target="_blank" rel="noopener">solscan.io</a></p>
       </div>
@@ -170,11 +170,11 @@
   <aside class="console" aria-label="Console">
     <div class="chead mono"><span><i class="dot"></i>console</span><button class="mini mono" data-act="clear">clear</button></div>
     <div class="log mono" id="log" aria-live="polite"></div>
-    <form class="cmd mono" id="cmdForm"><span>h3lix&gt;</span><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Command" placeholder="help"></form>
+    <form class="cmd mono" id="cmdForm"><span>RinOrb&gt;</span><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Command" placeholder="help"></form>
   </aside>
 </main>
 <div class="toast mono" id="toast" role="status"></div>
 <div class="wipe" id="wipe" aria-hidden="true"></div>
-<script type="module" src="../assets/js/term.js?v=3"></script>
+<script type="module" src="../assets/js/term.js?v=4"></script>
 </body>
 </html>
